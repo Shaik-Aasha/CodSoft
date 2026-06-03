@@ -1,0 +1,4 @@
+CustomerID,Gender,Age,Tenure,MonthlyCharges,Contract,PaymentMethod,SupportCalls,UsageHours,Churn,CustomerID,Gender,Age,,,,,,
+1001,Male,25,12,500,Monthly,Credit Card,2,120,0,1001,Male,654,,,,,,
+1002,Female,35,24,700,Yearly,UPI,1,200,0,1002,Female,918,,,,,,
+1003,Male,42,5,900,Monthly,Debit Card,5,60,1,1003,Male,1173.666667,,,,,,
